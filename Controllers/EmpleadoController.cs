@@ -33,7 +33,12 @@ namespace DSW1_T2_SejuroAlfaroWebApi.Controllers
         public async Task<IActionResult> ActualizarEmpleado([FromBody] Empleado empleado)
         {
             var mensaje = _service.actualizar(empleado);
-            return Ok(await Task.Run(() => mensaje));
+            return Ok(await Task.Run(() => new ApiResponse<Empleado>
+            {
+                message = mensaje,
+                success = true,
+                data = empleado
+            }));
         }
     }
 }
