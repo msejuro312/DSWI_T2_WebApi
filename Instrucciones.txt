@@ -1,0 +1,24 @@
+Consideraciones generales:
+•	Considerar el orden, la limpieza y la claridad de las respuestas.
+•	La base de datos que utilizará será DBRecursosHumanos.
+•	Inicie el proyecto con el nombre DSW1_T2_XXXX (donde XXXX serán sus apellidos y nombres)
+•	Puede utilizar ADO .Net
+
+
+Pregunta 1:
+Crea un proyecto Web API e implementa los métodos necesarios para resolver las siguientes operaciones:
+1.	Método llamado GetEmpleados que liste los registros de las tablas Empleados y Departamentos, visualizando: código del empleado, nombres completos, código y nombre del departamento, cargo, salario y fecha de ingreso. Crear el procedimiento almacenado para ejecutar el proceso, asignando alias a los campos.
+2.	Método llamado GetDepartamentos donde liste los registros de la tabla Departamentos. Crear el procedimiento almacenado.
+3.	Método llamado ActualizarEmpleado, que retorna un mensaje de tipo string, el cual permite ejecutar el proceso para actualizar un registro de la tabla Empleados por su campo cod_empleado, retornando el mensaje del proceso. Crear el procedimiento almacenado en la base de datos para ejecutar el proceso.
+
+
+Pregunta 2:
+En un proyecto ASP.NET Core MVC.
+Crear un Controlador llamado EmpleadosController, en dicho controlador:
+1.	Implementar el proceso en el proyecto donde se ejecute el método del listado de empleados (GetEmpleados).
+a.	En el controlador, implemente el método ActionResult ListadoEmpleados, donde liste los registros de la tabla Empleados obtenidos del método GetEmpleados del Web API. En la vista se debe agregar un enlace llamado Actualizar para ejecutar el proceso de la parte 2.
+b.	Agregue una vista para visualizar el listado. Considere que deberá implementar la paginación de los registros: 5 registros por página.
+2.	Implementar el proceso en el proyecto que permita actualizar un registro de Empleados por su campo cod_empleado.
+a.	En el controlador, implemente el método ActualizarEmpleado. En el método GET envíe los datos del registro a actualizar; en el método POST ejecute el método del Web API para actualizar los datos de un empleado por su código. En el proceso envíe la lista de Departamentos a la Vista a través de un ViewBag.
+b.	Desde la vista ListadoEmpleados, se debe mostrar la opción Actualizar para cada empleado. Al hacer clic en el ActionLink, se direccionará a la vista ActualizarEmpleado con los datos del empleado seleccionado. En la vista ActualizarEmpleado, defina un DropDownList para listar los departamentos y ejecute el proceso correctamente, visualizando un mensaje de confirmación.
+
